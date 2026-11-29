@@ -7,7 +7,7 @@ const server = http.createServer((req, res) => {
         200, 
         {"Content-Type": "text/plain"}
     )
-    res.end("Hello world")
+    res.end("Hello world!")
 })
 
 server.listen(PORT, () => {
